@@ -1,0 +1,31 @@
+campaign,start_day,end_day,assigned_households,status
+1,346,383,13,Eligible
+2,351,383,48,Eligible
+3,356,412,12,Eligible
+4,372,404,81,Eligible
+5,377,411,166,Eligible
+6,393,425,65,Eligible
+7,398,432,198,Eligible
+8,412,460,1076,Eligible
+9,435,467,176,Eligible
+10,463,495,123,Eligible
+11,477,523,214,Eligible
+12,477,509,170,Eligible
+13,504,551,1077,Eligible
+14,531,596,224,Eligible
+15,547,708,17,Incomplete follow-up
+16,561,593,188,Eligible
+17,575,607,202,Eligible
+18,587,642,1133,Eligible
+19,603,635,130,Eligible
+20,615,685,244,Incomplete follow-up
+21,624,656,65,Eligible
+22,624,656,276,Eligible
+23,646,684,183,Incomplete follow-up
+24,659,719,100,Incomplete follow-up
+25,659,691,187,Incomplete follow-up
+26,224,264,332,Eligible
+27,237,300,12,Eligible
+28,259,320,17,Eligible
+29,281,334,118,Eligible
+30,323,369,361,Eligible

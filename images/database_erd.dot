@@ -1,0 +1,25 @@
+digraph database {
+ graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.45", ranksep="0.65", fontname="Arial", label="Retail analytical model | logical relationships", labelloc=t, fontsize=20];
+ node [shape=record, style="rounded,filled", fillcolor="#f7f7f7", color="#6b7280", fontname="Arial", fontsize=11];
+ edge [color="#64748b", fontname="Arial", fontsize=10];
+ household [label="{households|PK household_key}"];
+ demographics [label="{demographics|PK household_key}"];
+ products [label="{products|PK product_id}"];
+ sales [label="{sales|receipt item grain; no line PK|household_key, basket_id|product_id, store_id, week_no|day, quantity, sales_value|discount fields}"];
+ campaigns [label="{campaigns|PK campaign|start_day, end_day}"];
+ assignments [label="{assignments|PK household_key + campaign}"];
+ coupons [label="{coupon_products|PK campaign + coupon_upc + product_id}"];
+ redemptions [label="{redemptions|household_key + day + coupon_upc + campaign}"];
+ exposure [label="{exposure|PK product_id + store_id + week_no|displayed, mailed}"];
+ household -> demographics [label="1 : 0..1"];
+ household -> sales [label="1 : many"];
+ products -> sales [label="1 : many"];
+ household -> assignments [label="1 : many"];
+ campaigns -> assignments [label="1 : many"];
+ campaigns -> coupons [label="1 : many"];
+ products -> coupons [label="1 : many"];
+ household -> redemptions [label="1 : many"];
+ campaigns -> redemptions [label="1 : many"];
+ coupons -> redemptions [label="campaign + UPC\nmany-to-many", style=dashed];
+ exposure -> sales [label="0..1 : many\nproduct + store + week", style=dashed];
+}

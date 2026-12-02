@@ -1,0 +1,9 @@
+table_name,rows,distinct_candidate_keys
+hh_demographic,801,801
+campaign_desc,30,30
+coupon_redempt,2318,2318
+campaign_table,7208,7208
+product,92353,92353
+coupon,124548,119384
+transaction_data (full row),2595732,2595732
+causal_data,36786524,36771279

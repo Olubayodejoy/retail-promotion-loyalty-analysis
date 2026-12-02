@@ -1,0 +1,6 @@
+check_name,passed
+Exposure join line reconciliation,t
+Exposure join sales reconciliation,t
+Full-price repeat implies repeat,t
+Campaign household uniqueness,t
+Customer segmentation reconciliation,t

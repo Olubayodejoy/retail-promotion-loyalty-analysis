@@ -1,0 +1,4 @@
+segment,households,mean_sales,mean_baskets,mean_discount_share_pct,mean_equal_period_change
+High (75%+),53,2809.81,99.21,79.79,416.06
+Medium (40-<75%),1969,3358.75,117.07,53.39,418.57
+Low (<40%),478,2709.51,83.21,33.32,290.16
