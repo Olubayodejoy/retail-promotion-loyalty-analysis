@@ -1,0 +1,47 @@
+table_name,column_name,postgresql_type,meaning,grain_or_key
+campaign_desc,description,text,Campaign type A B or C,Campaign
+campaign_desc,campaign,integer,Campaign identifier,Primary key
+campaign_desc,start_day,integer,First valid study day,Inclusive bound
+campaign_desc,end_day,integer,Last valid study day,Inclusive bound
+campaign_table,description,text,Campaign type,Assignment
+campaign_table,household_key,integer,Assigned household,Composite key part
+campaign_table,campaign,integer,Assigned campaign,Composite key part
+causal_data,product_id,bigint,Product identifier,Product-store-week key part
+causal_data,store_id,integer,Store identifier,Product-store-week key part
+causal_data,week_no,integer,Study week,Product-store-week key part
+causal_data,display,text,In-store display code; 0 means none,Exposure flag
+causal_data,mailer,text,Weekly mailer code; 0 means none,Exposure flag
+coupon,coupon_upc,bigint,Coupon identifier,Campaign-coupon-product key part
+coupon,product_id,bigint,Eligible product,Campaign-coupon-product key part
+coupon,campaign,integer,Campaign identifier,Campaign-coupon-product key part
+coupon_redempt,household_key,integer,Redeeming household,Redemption event key part
+coupon_redempt,day,integer,Study day of redemption,Redemption event key part
+coupon_redempt,coupon_upc,bigint,Redeemed coupon,Redemption event key part
+coupon_redempt,campaign,integer,Campaign identifier,Redemption event key part
+hh_demographic,age_desc,text,Age band,Household attribute
+hh_demographic,marital_status_code,text,Source marital category code,Household attribute
+hh_demographic,income_desc,text,Income band,Household attribute
+hh_demographic,homeowner_desc,text,Homeownership category,Household attribute
+hh_demographic,hh_comp_desc,text,Household composition,Household attribute
+hh_demographic,household_size_desc,text,Household size category,Household attribute
+hh_demographic,kid_category_desc,text,Children category,Household attribute
+hh_demographic,household_key,integer,Household identifier,Primary key
+product,product_id,bigint,Product identifier,Primary key
+product,manufacturer,integer,Manufacturer identifier,Product attribute
+product,department,text,Store department,Product attribute
+product,brand,text,Brand type,Product attribute
+product,commodity_desc,text,Commodity category,Product attribute
+product,sub_commodity_desc,text,Subcategory,Product attribute
+product,curr_size_of_product,text,Package size descriptor,Product attribute
+transaction_data,household_key,integer,Shopping household,Receipt item
+transaction_data,basket_id,bigint,Basket identifier,Multiple items per basket
+transaction_data,day,integer,Study day of purchase,Receipt item
+transaction_data,product_id,bigint,Purchased product,Receipt item
+transaction_data,quantity,integer,Recorded quantity,Receipt item
+transaction_data,sales_value,numeric(14;2),Recorded retailer receipts USD; not necessarily shopper outlay,Receipt item measure
+transaction_data,store_id,integer,Store identifier,Receipt item
+transaction_data,retail_disc,numeric(14;2),Loyalty card discount; generally negative,Receipt item measure
+transaction_data,trans_time,integer,Time represented as HHMM,Receipt item
+transaction_data,week_no,integer,Study week,Receipt item
+transaction_data,coupon_disc,numeric(14;2),Manufacturer coupon discount; generally negative,Receipt item measure
+transaction_data,coupon_match_disc,numeric(14;2),Retailer coupon match discount; generally negative,Receipt item measure
